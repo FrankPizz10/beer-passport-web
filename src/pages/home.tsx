@@ -65,7 +65,7 @@ const Home = () => {
                 <span>BeerPassport · Pour Your Path. · 21+ only. Please drink responsibly.</span>
                 <span className='socialLinks'>
                     <a href='https://www.instagram.com/beerpassportapp' target='_blank' rel='noopener noreferrer' aria-label='BeerPassport on Instagram'><FaInstagram /> Instagram</a>
-                    <a href='https://www.tiktok.com/@beerpassportofficial' target='_blank' rel='noopener noreferrer' aria-label='BeerPassport on TikTok'><FaTiktok /> TikTok</a>
+                    <a href='https://www.tiktok.com/@beer.passport' target='_blank' rel='noopener noreferrer' aria-label='BeerPassport on TikTok'><FaTiktok /> TikTok</a>
                 </span>
                 <span className='footerLinks'>
                     <a href='/privacy'>Privacy Policy</a>
