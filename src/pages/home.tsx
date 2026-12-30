@@ -1,5 +1,6 @@
 import '../App.css';
 import { DiAndroid, DiApple } from "react-icons/di";
+import { FaInstagram, FaTiktok } from "react-icons/fa";
 import qrCode from '../assets/BeerPassportQR.png'
 import beerLogo from '../assets/BeerIcon.png'
 import { motion } from "framer-motion"
@@ -62,6 +63,10 @@ const Home = () => {
 
             <footer className='footer'>
                 <span>BeerPassport · Pour Your Path. · 21+ only. Please drink responsibly.</span>
+                <span className='socialLinks'>
+                    <a href='https://www.instagram.com/beerpassportapp' target='_blank' rel='noopener noreferrer' aria-label='BeerPassport on Instagram'><FaInstagram /> Instagram</a>
+                    <a href='https://www.tiktok.com/@beer.passport' target='_blank' rel='noopener noreferrer' aria-label='BeerPassport on TikTok'><FaTiktok /> TikTok</a>
+                </span>
                 <span className='footerLinks'>
                     <a href='/privacy'>Privacy Policy</a>
                     <a href='/terms'>Terms of Use</a>
