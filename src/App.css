@@ -41,3 +41,7 @@
 .footerLinks a,.footer a{color:var(--gold);text-decoration:none}
 .footerLinks a:hover,.footer a:hover{text-decoration:underline}
 .brand{text-decoration:none}
+
+.legal .navCta{color:var(--navy)}
+.legal .brand{color:var(--cream)}
+.legal .footer{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px}
