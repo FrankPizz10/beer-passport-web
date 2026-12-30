@@ -1,58 +1,15 @@
-.header {
-  background-color: #EFC35D;
-  width: 100%;
-  height: auto;
-  padding: 20px;
-  box-sizing: border-box;
-  text-align: center;
-}
-
-.content {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding: 20px;
-  height: 80vh;
-}
-
-.header > h1 {
-  margin: 0;
-}
-
-.qrContainer {
-  padding: 10px;
-}
-
-.qrContainer > img {
-  border-radius: 10px;
-}
-
-.logo > img {
-  width: 152px;
-  height: auto;
-  border-radius: 10px;
-}
-
-/* Hide the div on screens smaller than or equal to 768px */
-@media only screen and (max-width: 768px) {
-  .hide-on-mobile {
-    display: none;
-  }
-}
-
-.buttonContainer {
-  display: flex;
-  padding: 5px;
-}
-
-@media only screen and (max-width: 768px) {
-  .buttonContainer {
-    flex-direction: column;
-    align-items: center;
-  }
-}
-
-.buttonContainer > a {
-  padding: 10px;
-}
+:root{--navy:#081723;--ink:#142f44;--cream:#faf7f1;--gold:#d5b06b;--gold-deep:#9e6e18}
+body{background:var(--navy);color:var(--cream)}
+.header{padding:28px 20px 8px;text-align:center;box-sizing:border-box}
+.header>h1{margin:0;font-family:Georgia,'Times New Roman',serif;font-weight:600;letter-spacing:.01em;color:var(--cream)}
+.content{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:12px 20px 48px;min-height:78vh;box-sizing:border-box;text-align:center}
+.logo>img{width:168px;height:auto;border-radius:28px;border:2px dashed var(--gold);padding:10px;background:var(--navy);box-sizing:border-box}
+.content>h2{font-family:Georgia,'Times New Roman',serif;font-weight:500;color:var(--gold);margin:26px 0 8px}
+.qrContainer{padding:18px;margin-top:10px;background:var(--cream);border-radius:18px}
+.qrContainer>img{display:block;width:180px;height:180px;border-radius:8px}
+@media only screen and (max-width:768px){.hide-on-mobile{display:none}}
+.buttonContainer{display:flex;gap:14px;padding:22px 5px 5px;flex-wrap:wrap;justify-content:center}
+.buttonContainer>a{padding:0;text-decoration:none}
+.buttonContainer button{display:inline-flex;align-items:center;gap:9px;background:var(--gold);color:var(--navy);border:1px solid var(--gold);border-radius:999px;padding:.75em 1.5em;font-weight:700;cursor:pointer;transition:transform .15s ease,background .15s ease}
+.buttonContainer button:hover{background:var(--cream);transform:translateY(-1px)}
+@media only screen and (max-width:768px){.buttonContainer{flex-direction:column;align-items:center}.logo>img{width:140px}}
