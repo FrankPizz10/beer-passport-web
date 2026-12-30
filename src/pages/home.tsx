@@ -61,9 +61,12 @@ const Home = () => {
             </section>
 
             <footer className='footer'>
-                <span>BeerPassport</span>
-                <span className='dot'>·</span>
-                <span>Pour Your Path.</span>
+                <span>BeerPassport · Pour Your Path. · 21+ only. Please drink responsibly.</span>
+                <span className='footerLinks'>
+                    <a href='/privacy'>Privacy Policy</a>
+                    <a href='/terms'>Terms of Use</a>
+                    <a href='/delete-account'>Delete Account</a>
+                </span>
             </footer>
         </main>
     )
